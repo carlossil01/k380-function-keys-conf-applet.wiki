@@ -11,7 +11,7 @@ Applet with Keyboard k380.
 add in startup applications: python your_path/applet.py.
 
 
-### ** configuration:**
+### **Configuration:**
 block function default in True. (config.py)
 
 > Base on https://github.com/jergusg/k380-function-keys-conf
