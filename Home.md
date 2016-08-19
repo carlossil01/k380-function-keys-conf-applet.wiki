@@ -1,20 +1,20 @@
-Welcome to the k380-function-keys-conf-applet wiki!
+# **Welcome to the k380-function-keys-conf-applet wiki!**
 
 Applet with Keyboard k380.
 
-installation:
+**installation:**
 
-1 - clone repository.
-2 - add sudo password in config.py (this applet need root permisions).
+* 1. clone repository.
+*1.  1. add sudo password in config.py (this applet need root permisions).
 
-Startup application:
+### **Startup application:**
 add in startup applications: python your_path/applet.py.
 
 
-configuration:
+**### configuration:**
 block function default in True. (config.py)
 
-Base on https://github.com/jergusg/k380-function-keys-conf
+> Base on https://github.com/jergusg/k380-function-keys-conf
 Thanks for all.
 
 
