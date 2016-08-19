@@ -4,10 +4,10 @@ Applet with Keyboard k380.
 
 installation:
 
-clone repository.
-add sudo password in config.py (this applet need root permisions).
+1 - clone repository.
+2 - add sudo password in config.py (this applet need root permisions).
 
-run applet in startup (ubuntu/debian):
+Startup application:
 add in startup applications: python your_path/applet.py.
 
 
