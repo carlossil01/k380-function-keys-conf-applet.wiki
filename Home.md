@@ -3,13 +3,16 @@ Welcome to the k380-function-keys-conf-applet wiki!
 Applet with Keyboard k380.
 
 installation:
-clone repository, default in /opt/keyboard_applet
-if you want clone in other folder change 'icon_path' in config.py.
 
-this applet need root permisions, change 'sudoPassword' in config.py.
+1 clone repository.
+2 add sudo password in config.py (this applet need root permisions)
 
-for run in startup session in ubuntu:
-add in startup applications: python /opt/keyboard_applet/applet.py or path where you clone this repository.
+run applet in startup (ubuntu/debian):
+add in startup applications: python your_path/applet.py.
+
+
+configuration:
+block function default in True. (config.py)
 
 Base on https://github.com/jergusg/k380-function-keys-conf
 Thanks for all.
