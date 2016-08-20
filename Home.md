@@ -5,7 +5,7 @@ Applet with Keyboard k380.
 **installation:**
 
 * clone repository.
-* add sudo password in config.py (this applet need root permisions).
+* sudo python setup.py
 
 ### **Startup application:**
 add in startup applications: python your_path/applet.py.
